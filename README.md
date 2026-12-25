@@ -12,7 +12,7 @@
 <sub>Boas festas, bons estudos e código com propósito.</sub>
 
 <br />
-<sub>Evento ativo em 24/12 · America/Sao_Paulo</sub>
+<sub>Evento ativo em 25/12 · America/Sao_Paulo</sub>
 
 </div>
 
