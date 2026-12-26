@@ -1,24 +1,3 @@
-<!-- profile-event:start -->
-<div align="center">
-
-### `🎄 ✨ 🟢 Natal`
-
-<img src="https://img.shields.io/badge/Natal-holiday--green-06BB12?style=for-the-badge&labelColor=000000" alt="Natal" />
-
-**Que os builds venham verdes e os commits tragam boas entregas.**
-
-<br />
-
-<sub>Boas festas, bons estudos e código com propósito.</sub>
-
-<br />
-<sub>Evento ativo em 25/12 · America/Sao_Paulo</sub>
-
-</div>
-
----
-
-<!-- profile-event:end -->
 <p align="center">
   <img src="./assets/image.png" alt="Banner de Vinicius Prati com Tux, circuitos e servidores Linux" />
 </p>
