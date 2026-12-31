@@ -1,3 +1,24 @@
+<!-- profile-event:start -->
+<div align="center">
+
+### `🎆 🚀 🟢 Ano Novo`
+
+<img src="https://img.shields.io/badge/Ano%20Novo-next--version-06BB12?style=for-the-badge&labelColor=000000" alt="Ano Novo" />
+
+**Novo ciclo inicializado com energia de projeto bem estruturado.**
+
+<br />
+
+<sub>Que venham novas versões, novos aprendizados e bons deploys.</sub>
+
+<br />
+<sub>Evento ativo em 31/12 · America/Sao_Paulo</sub>
+
+</div>
+
+---
+
+<!-- profile-event:end -->
 <p align="center">
   <img src="./assets/image.png" alt="Banner de Vinicius Prati com Tux, circuitos e servidores Linux" />
 </p>
