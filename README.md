@@ -12,7 +12,7 @@
 <sub>Que venham novas versões, novos aprendizados e bons deploys.</sub>
 
 <br />
-<sub>Evento ativo em 31/12 · America/Sao_Paulo</sub>
+<sub>Evento ativo em 01/01 · America/Sao_Paulo</sub>
 
 </div>
 
